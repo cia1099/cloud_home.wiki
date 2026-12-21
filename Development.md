@@ -31,7 +31,7 @@ Where things are:
 | `scripts/` | end-to-end scripts, release helpers |
 | `packaging/` | the Linux and macOS installers |
 | `spec/` | backend, update and chat designs |
-| `wiki/` | the source of these pages |
+| `wiki/` | the source of the hand-written pages only; the Setup and Installation pages are generated: edit them in `manager-site/src/build/setup/` and run `bun run build:wiki` in `manager-site/` |
 | `design/` | design specs and mockups |
 
 ## Configure
@@ -45,7 +45,6 @@ Edit `.env` and set `JWT_SECRET` to any long random string (`openssl rand -base6
 ```
 DEV_DRIVE_PATH=/tmp/cloud_home_drive    # a throwaway folder that plays the external drive
 ADMIN_PASSWORD=dev-admin-password       # only if you work on the Administration page
-REGISTRATION_MODE=open                  # skips approval, handy while developing
 ```
 
 Every key is described in [Configuration](Configuration). `.env` is git-ignored; never commit it.
